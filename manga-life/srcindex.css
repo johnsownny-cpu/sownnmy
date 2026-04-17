@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .animate-\\[scaleIn_0\\.2s_ease-out\\] {
+    animation: scaleIn 0.2s ease-out;
+  }
+  .animate-\\[scaleIn_0\\.3s_ease-out\\] {
+    animation: scaleIn 0.3s ease-out;
+  }
+}
